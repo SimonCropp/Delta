@@ -12,6 +12,16 @@ charset = utf-8
 # Convention (not tool-enforced): line comments go on their own line directly above the code they
 # describe, never trailing at the end of a code line.
 
+# Verify.Playwright
+dotnet_diagnostic.VPW001.severity = error
+
+# ProjectFiles
+dotnet_diagnostic.PROJFILES006.severity = error
+dotnet_diagnostic.PROJFILES007.severity = error
+dotnet_diagnostic.PROJFILES008.severity = error
+dotnet_diagnostic.PROJFILES009.severity = error
+dotnet_diagnostic.PROJFILES010.severity = error
+
 # Redundant accessor body
 resharper_redundant_accessor_body_highlighting = error
 
@@ -273,6 +283,7 @@ resharper_redundant_suppress_nullable_warning_expression_highlighting = error
 resharper_redundant_using_directive_highlighting = error
 resharper_redundant_verbatim_string_prefix_highlighting = error
 resharper_redundant_lambda_signature_parentheses_highlighting = error
+resharper_redundant_lambda_parameter_type_highlighting = error
 resharper_replace_substring_with_range_indexer_highlighting = warning
 resharper_suggest_var_or_type_built_in_types_highlighting = error
 resharper_suggest_var_or_type_elsewhere_highlighting = error
@@ -343,9 +354,12 @@ resharper_wrap_after_dot_in_method_calls = false
 resharper_wrap_before_binary_pattern_op = false
 resharper_wrap_object_and_collection_initializer_style = chop_always
 resharper_place_simple_initializer_on_single_line = false
+resharper_wrap_lines = false
 
 # space
 resharper_space_around_lambda_arrow = true
+csharp_space_after_cast = true
+resharper_space_within_single_line_array_initializer_braces = false
 
 dotnet_style_require_accessibility_modifiers = never:error
 resharper_place_type_constraints_on_same_line = false
