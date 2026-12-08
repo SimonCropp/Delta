@@ -14,7 +14,7 @@
     <PackageVersion Include="Npgsql" Version="11.0.0" />
     <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.193" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
     <PackageVersion Include="Verify.AspNetCore" Version="6.0.0" />
     <PackageVersion Include="Verify.EntityFramework" Version="17.0.1" />
