@@ -20,7 +20,7 @@
     <PackageVersion Include="Verify.EntityFramework" Version="17.0.1" />
     <PackageVersion Include="Verify.MicrosoftLogging" Version="5.0.0" />
     <PackageVersion Include="Verify.TUnit" Version="33.9.4" />
-    <PackageVersion Include="TUnit" Version="1.95.1" />
+    <PackageVersion Include="TUnit" Version="1.95.3" />
     <PackageVersion Include="Verify.SqlServer" Version="12.6.0" />
     <PackageVersion Include="Argon" Version="0.41.0" />
     <PackageVersion Include="DiffEngine" Version="21.2.4" />
