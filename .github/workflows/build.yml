@@ -79,6 +79,7 @@ jobs:
       #  * the instance folder (master, msdb, tempdb, error logs), through a junction, since LocalDB
       #    derives it from LOCALAPPDATA.
       #  * the data folder, through LocalDBData.
+      #  * the temp folder, through TEMP and TMP, for any database a test puts there itself.
       # The step runs on every VM, not only 8 KB ones, so a break in it shows on the next build.
       - name: Put LocalDB files on a 4 KB sector volume
         shell: pwsh
@@ -141,8 +142,9 @@ jobs:
           New-Item -ItemType Directory -Force (Split-Path $instances) | Out-Null
           New-Item -ItemType Junction -Path $instances -Target $target | Out-Null
 
-          New-Item -ItemType Directory -Force 'L:\LocalDb' | Out-Null
-          "LocalDBData=L:\LocalDb" >> $env:GITHUB_ENV
+          # For the steps after this one. .NET reads TMP before TEMP
+          New-Item -ItemType Directory -Force 'L:\LocalDb', 'L:\Temp' | Out-Null
+          'LocalDBData=L:\LocalDb', 'TEMP=L:\Temp', 'TMP=L:\Temp' >> $env:GITHUB_ENV
 
       # One test project at a time: DeltaTests and Delta.EFTests both start LocalDB instances, and
       # started together on a fresh runner the second fails with "SQL Server process failed to start".
